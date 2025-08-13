@@ -1,0 +1,261 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="description" content="Escuela ukse, pagina con informacion de la escuela">
+    <meta name="keywords" content="Escuela,estudiantes,londres">
+    <!-- Bootstrap -->
+    <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.7/dist/css/bootstrap.min.css" rel="stylesheet"
+     integrity="sha384-LN+7fdVzj6u52u30Kp6M/trliBMCMKTyK833zpbD+pXdCLuTusPj697FH4R/5mcr" crossorigin="anonymous">
+    <!-- CSS -->
+     <link rel="stylesheet" href="./styles/styles.css">
+    <title>Escuela UKSE</title>
+</head>
+<body>
+<header>
+<nav class="navbar navbar-expand-lg bg-navbar-propio">
+  <div class="container-fluid">
+    <a class="navbar-brand" href="#">
+    <img src="./assets/ukuk.png" alt=""></a>
+    <button class="navbar-toggler" type="button" data-bs-toggle="collapse" data-bs-target="#navbarNav" aria-controls="navbarNav" aria-expanded="false" aria-label="Toggle navigation">
+      <span class="navbar-toggler-icon"></span>
+    </button>
+    <div class="collapse navbar-collapse" id="navbarNav">
+      <ul class="navbar-nav">
+        <li class="nav-item">
+          <a class="nav-link active" aria-current="page" href="#">Home</a>
+        </li>
+        <li class="nav-item">
+          <a class="nav-link" href="#">Courses</a>
+        </li>
+        <li class="nav-item">
+          <a class="nav-link" href="#">Students</a>
+        </li>
+        <li class="nav-item">
+          <a class="nav-link" href="" >Contact</a>
+        </li>
+      </ul>
+    </div>
+  </div>
+</nav>
+</header>   
+<section class="accordeon-container">
+<div class="accordion" id="accordionExample">
+  <div class="accordion-item">
+    <h2 class="accordion-header">
+      <button class="accordion-button" type="button" data-bs-toggle="collapse" data-bs-target="#collapseOne" aria-expanded="true" aria-controls="collapseOne">
+        Accordion Item #1
+      </button>
+    </h2>
+    <div id="collapseOne" class="accordion-collapse collapse show" data-bs-parent="#accordionExample">
+      <div class="accordion-body">
+        <strong>This is the first item’s accordion body.</strong> It is shown by default, until the collapse plugin adds the appropriate classes that we use to style each element. These classes control the overall appearance, as well as the showing and hiding via CSS transitions. You can modify any of this with custom CSS or overriding our default variables. It’s also worth noting that just about any HTML can go within the <code>.accordion-body</code>, though the transition does limit overflow.
+      </div>
+    </div>
+  </div>
+  <div class="accordion-item">
+    <h2 class="accordion-header">
+      <button class="accordion-button collapsed" type="button" data-bs-toggle="collapse" data-bs-target="#collapseTwo" aria-expanded="false" aria-controls="collapseTwo">
+        Accordion Item #2
+      </button>
+    </h2>
+    <div id="collapseTwo" class="accordion-collapse collapse" data-bs-parent="#accordionExample">
+      <div class="accordion-body">
+        <strong>This is the second item’s accordion body.</strong> It is hidden by default, until the collapse plugin adds the appropriate classes that we use to style each element. These classes control the overall appearance, as well as the showing and hiding via CSS transitions. You can modify any of this with custom CSS or overriding our default variables. It’s also worth noting that just about any HTML can go within the <code>.accordion-body</code>, though the transition does limit overflow.
+      </div>
+    </div>
+  </div>
+  <div class="accordion-item">
+    <h2 class="accordion-header">
+      <button class="accordion-button collapsed" type="button" data-bs-toggle="collapse" data-bs-target="#collapseThree" aria-expanded="false" aria-controls="collapseThree">
+        Accordion Item #3
+      </button>
+    </h2>
+    <div id="collapseThree" class="accordion-collapse collapse" data-bs-parent="#accordionExample">
+      <div class="accordion-body">
+     <strong>This is the third item’s accordion body.</strong> It is hidden by default, until the collapse plugin adds the appropriate classes that we use to style each element. These classes control the overall appearance, as well as the showing and hiding via CSS transitions. You can modify any of this with custom CSS or overriding our default variables. It’s also worth noting that just about any HTML can go within the <code>.accordion-body</code>, though the transition does limit overflow.
+     </div>
+    </div>
+  </div>
+</div>
+</section>   
+<section class="carousel-container">
+<div id="carouselExampleCaptions" class="carousel slide">
+  <div class="carousel-indicators">
+    <button type="button" data-bs-target="#carouselExampleCaptions" data-bs-slide-to="0" class="active" aria-current="true" aria-label="Slide 1"></button>
+    <button type="button" data-bs-target="#carouselExampleCaptions" data-bs-slide-to="1" aria-label="Slide 2"></button>
+    <button type="button" data-bs-target="#carouselExampleCaptions" data-bs-slide-to="2" aria-label="Slide 3"></button>
+  </div>
+  <div class="carousel-inner">
+    <div class="carousel-item active">
+      <img src="./assets/schoolkids.jfif" class="d-block w-100" alt="...">
+      <div class="carousel-caption d-none d-md-block">
+        <h5>UK school</h5>
+        <p>Es una escuela de inglés líder con sede en Londres, Reino Unido.</p>
+      </div>
+    </div>
+    <div class="carousel-item">
+      <img src="./assets/schoolkids.jfif" class="d-block w-100" alt="...">
+      <div class="carousel-caption d-none d-md-block">
+        <h5>UKSE</h5>
+        <p>Sede en londres</p>
+      </div>
+    </div>
+    <div class="carousel-item">
+      <img src="./assets/schoolkids.jfif" class="d-block w-100" alt="...">
+      <div class="carousel-caption d-none d-md-block">
+        <h5>UK School of English</h5>
+        <p>Es una escuela de inglés líder con sede en Londres, Reino Unido.</p>
+      </div>
+    </div>
+  </div>
+  <button class="carousel-control-prev" type="button" data-bs-target="#carouselExampleCaptions" data-bs-slide="prev">
+    <span class="carousel-control-prev-icon" aria-hidden="true"></span>
+    <span class="visually-hidden">Previous</span>
+  </button>
+  <button class="carousel-control-next" type="button" data-bs-target="#carouselExampleCaptions" data-bs-slide="next">
+    <span class="carousel-control-next-icon" aria-hidden="true"></span>
+    <span class="visually-hidden">Next</span>
+  </button>
+</div>
+</section>
+<section class="container-fluid">
+<h1>UK SCHOOL OF ENGLISH (UKSE)</h1>
+Bienvenidos a UK School of English, el lugar donde realmente comienza tu camino hacia el dominio del inglés y el desarrollo de todo tu potencial. Nos complace que hayas elegido explorar las oportunidades que ofrecemos y, como director, es un placer compartir contigo lo que convierte a nuestra institución en una opción líder para estudiantes de todo el mundo.
+El"UKSE School of English" es una escuela de inglés ubicada en Croydon, al sur de Londres. Se especializa en ofrecer cursos de inglés con un enfoque comunicativo y holístico, incluyendo inmersión cultural en las costumbres y el idioma del Reino Unido. La escuela fue fundada en 2002 y se enfoca en brindar cursos de inglés de calidad y rentables, con el objetivo de ofrecer una experiencia de aprendizaje memorable.
+La UKSE realiza investigaciones, estudios de impacto ambiental, proyectos de gestión, cursos de capacitación y actividades de divulgación científica relacionadas con el karst y los sistemas endorreicos. 
+En resumen, la escuela UKSE es un centro de investigación y formación de la UNSa dedicado al estudio de zonas kársticas y sistemas endorreicos, con un enfoque en la investigación científica, la gestión sostenible y la formación de profesionales. </p>
+<img src="./assets/logo (1).png" alt="">    
+<h2>De que trata</h2>
+<p>En UKSE, nos enorgullecemos de crear un entorno de aprendizaje dinámico, inclusivo y de apoyo donde los estudiantes se sienten empoderados para alcanzar sus metas. Ya sea que busques mejorar tu inglés para tu desarrollo académico, profesional o personal, nuestros cursos están diseñados pensando en ti. Entendemos que cada estudiante es único y nuestros programas se adaptan cuidadosamente a diversas necesidades y estilos de aprendizaje.
+ Con el tiempo, UK School ha construido su reputación empleando buenos profesores, teniendo precios razonables, con un ambiente amigable y servicial y organizando actividades de interés para los estudiantes.</p>
+<h2>Sobre la empresa</h2> 
+<p>La escuela UK School of English (UKSE) es una institución con sede en Londres, Reino Unido, dedicada a la enseñanza del idioma inglés. Se fundó en enero de 2002 y se describe como líder en la enseñanza de inglés. 
+ UKSE ofrece cursos de inglés para diversos propósitos y niveles, incluyendo cursos generales, preparación para exámenes como IELTS y Cambridge, y cursos especializados para profesionales. También ofrecen opciones de aprendizaje flexibles, como cursos en línea y en el aula. 
+ Estudiar en UKSE te da la oportunidad de sumergirte en la cultura británica, conocer estudiantes de diferentes orígenes y formar parte de una comunidad global de estudiantes. Creemos que aprender inglés no se trata solo de gramática y vocabulario, sino de abrir puertas a nuevas experiencias, forjar conexiones y aprovechar oportunidades que pueden transformar tu futuro.</p>
+<h3> Cual es nuestra mision </h3>
+<p>En UKSE, nuestra misión es inspirarte y guiarte hacia el éxito, ayudándote a superar retos y expectativas. Nos comprometemos a acompañarte en este camino, garantizando que tu tiempo con nosotros no solo sea educativo, sino también memorable y gratificante.</p>
+<h3> ¿Porque elegirnos? </h3>
+<p>Esperamos darle la bienvenida y trabajar juntos para alcanzar sus aspiraciones. ¡Hagamos de este un viaje inolvidable!</p>
+<h4>¿Como contactarnos?</h4>
+<article> Phone +44 730 066 0786 | +44 203 302 3392. E-mail info@ukse.org.uk</article>
+<img src="./assets/logo2..png" alt="">
+<h5>Mas informacion</h5>
+<a href="https://www.ukse.org.uk/" target="_blank">Link de interes</a>
+</section>
+<div class="row">
+ <h1>Becas para Mujeres en STEM</h1>   
+ <p>El British Council también ofrece becas específicas para mujeres que estudian carreras en Ciencia, Tecnología, Ingeniería y Matemáticas (STEM)</p>
+ <article class="col">UK SCHOOL OF ENGLISH 
+ <p>Fundada en enero de 2002, es una escuela de inglés líder en South Croydon. </p></article>
+ <article class="col">Nuesta promesa
+ <p>Nuestro plan de estudios incorpora un enfoque comunicativo y holístico con inmersión cultural en las costumbres y el idioma del Reino Unido.</p></article>
+ <article class="col">Nuestra ubicacion
+ <p>71A South End, Croydon CR0 1BF </p>
+ </div>
+<section class="grid-container">
+ <!--   <article class="hijo">Article 1</article>
+    <article>Article 1</article>
+    <article>Article 1</article>
+    <article>Article 1</article>
+    <article>Article 1</article>
+    <article>Article 1</article>
+    <article>Article 1</article>
+    <article>Article 1</article>
+    <article>Article 1</article> -->
+</section>   
+<h5>LINKS</h5>
+<header>
+   <nav>
+        <ul>
+            <li>
+                <a href="#">Home</a>
+            </li>
+            <li>
+                <a href="./pages/sobreNosotros.html">Sobre Nosotros</a>
+            </li>
+            <li>
+                <a href="./pages/contacto.html">Contacto</a>
+            </li>
+        </ul>
+   </nav>
+</header>   
+ <nav class="navbar">
+ <img class="uk-school" src="./assets/becasinternacionales.png" alt="">   
+ <ul>
+    <li>
+         <a class="navbar-link" href="">BECA 1</a>
+    </li>
+    <li>
+         <a class="navbar-link" href="">BECA 2</a>
+    </li>
+    <li>
+         <a class="navbar-link" href="">BECA 3</a>
+    </li>
+    <li>
+        <a class="navbar-link" href="">BECA 4</a>
+    </li>
+    <li>
+        <a class="navbar-link" href="">BECA 5</a>
+    </li>
+    <li>
+        <a class="navbar-link" href="">BECA 6</a>
+ </ul>
+ </nav>
+</header>
+
+<main>
+<section class="card-container">
+   <div class="card">
+    <h4>Producto 1</h4>
+    <img src="./assets/becas-great-espanol-2.webp" alt="">
+    <p>Becas Great</p>
+    <h5>12.000 a 30.000€</h5>
+    <a href="#" class="card-button">Ver detalle</a>
+   </div>
+   <div class="card">
+    <h4>Producto 2</h4>
+    <img src="./assets/becarhodes.jfif" alt="">
+    <p>Becas Rhodes</p>
+    <h5>10.000 a 30.000€</h5>
+    <a href="#" class="card-button">Ver detalle</a>
+   </div>
+   <div class="card">
+    <h4>Producto 3</h4>
+    <img src="./assets/becaschevening.jpg" alt="">
+    <p>Becas Chevening</p>
+    <h5>11.000 a 30.000€</h5>
+    <a href="#" class="card-button">Ver detalle</a>
+   </div>
+   <div class="card">
+    <h4>Producto 4</h4>
+    <img src="./assets/becasucess.webp" alt="">
+    <p>becas UCES</p>
+    <h5>16.000 a 30.000€</h5>
+    <a href="#" class="card-button">Ver detalle</a>
+   </div>
+   <div class="card">
+    <h4>Producto 5</h4>
+    <img src="./assets/becasoxford.webp" alt="">
+    <p>Becas Oxford</p>
+    <h5>15.000 a 30.000€</h5>
+    <a href="#" class="card-button">Ver detalle</a>
+   </div>
+   <div class="card">
+    <h4>Producto 6</h4>
+    <img src="./assets/britishcouncil.avif" alt="">
+    <p>Becas British Council</p>
+    <h5>13.000 a 40.000€</h5>
+    <a href="#" class="card-button">Ver detalle</a>
+   </div>
+</section>
+ </main>
+ <footer>
+  <p>Copyright todos los derechos reservados</p>
+ </footer>
+<!-- Bootstrap JS -->
+<script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.7/dist/js/bootstrap.bundle.min.js"
+integrity="sha384-ndDqU0Gzau9qJ1lfW4pNLlhNTkCfHzAVBReH9diLvGRem5+R9g2FzA8ZGN954O5Q" crossorigin="anonymous"></script>   
+</body>
+</html>

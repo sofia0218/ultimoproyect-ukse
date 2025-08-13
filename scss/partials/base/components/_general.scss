@@ -1,0 +1,17 @@
+h1 {
+    color:green
+}
+p {
+    font-size: 24px;
+}
+h3 {
+    color:blue
+}
+
+
+.info-button {
+    background-color: red;
+    &:hover {
+        color:aqua;
+    }
+}
